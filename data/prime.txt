@@ -1,0 +1,22 @@
+A prime number is a natural number greater than 1 that has exactly two distinct factors:
+
+1
+
+Itself
+
+That means a prime number can only be divided evenly (without a remainder) by 1 and itself.
+
+Examples of prime numbers:
+
+2 (divisors: 1, 2) → Smallest and the only even prime number
+
+3 (divisors: 1, 3)
+
+5 (divisors: 1, 5)
+
+7, 11, 13, 17, ...
+
+Non-prime numbers (composite numbers):
+
+These have more than two factors.
+Example: 4 (divisors: 1, 2, 4), 6 (divisors: 1, 2, 3, 6).

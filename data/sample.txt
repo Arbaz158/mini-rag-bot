@@ -1,0 +1,11 @@
+RAG combines retrieval with generation.
+
+Retrieval-Augmented Generation (RAG) is a technique that enhances large language models by providing them with relevant external knowledge. This approach combines the power of information retrieval systems with the generative capabilities of language models.
+
+Key components of RAG include:
+1. Document ingestion and processing
+2. Vector embeddings and storage
+3. Semantic search and retrieval
+4. Context-aware generation
+
+RAG systems are particularly useful for applications that require up-to-date information or domain-specific knowledge that may not be present in the model's training data.
